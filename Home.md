@@ -10,4 +10,16 @@ This wiki is designed with two goals.
 1. To help developers be able to create their own extensions onto TCR. 
 2. To help server owners setup and diagnose issues they may encounter when using TCR.
 
-There will be a section for both developers and server owners to achieve their goals. 
+Please visit the sections below for more information. They are divided by resources for developers and resources for server owners.
+
+### Server Owner Resources
+* First-time Setup
+* Setting up a Discord Relay
+
+### Developer Resources
+These resources are aimed to help you design your own chat relay mod using TCR as a core framework.
+* Initial Setup
+* Interfaces
+* Utilities
+* Chat Hooks
+* Command System
