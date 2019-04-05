@@ -1,4 +1,4 @@
-# TerrariaChatRelay
+# Welcome to the TerrariaChatRelay Wiki!
 An easy-to-use, extensible framework for relaying chat to any endpoint
 
 **This is a server-side only mod and will only work from a server console.**
