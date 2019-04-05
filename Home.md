@@ -13,7 +13,7 @@ This wiki is designed with two goals.
 Please visit the sections below for more information. They are divided by resources for developers and resources for server owners.
 
 ### Server Owner Resources
-* First-time Setup
+* [First-time Setup](First-Time-Setup---Server-Owner)
 * Setting up a Discord Relay
 
 ### Developer Resources
