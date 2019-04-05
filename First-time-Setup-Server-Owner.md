@@ -1,4 +1,4 @@
-Installing TerrariaChatRelay (or TCR for short) is very simple as installing the required mods and starting up your server. 
+Installing TerrariaChatRelay (or TCR for short) is very simple as installing the required mods and starting up your server. Only the server is required to download and install this mod. If you try to run the mod from in-game using Terraria.exe, it will automatically be disabled.
 
 **This mod will only run from a server console. You must use tModLoaderServer.exe.**
 
