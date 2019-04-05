@@ -3,7 +3,8 @@ ___
 **Server Owner**
 - [**Home**](Home)
 - [First-time Setup](First-time-Setup---Server-Owner)
-- Discord
+- Discord Relay
 ___
-- [Getting started Guides](./home#getting-started)
+**Developer**
+- [Initial Setup](Home)
 ___
