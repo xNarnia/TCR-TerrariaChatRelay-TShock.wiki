@@ -1,4 +1,4 @@
-<a href="https://tmodloader.net"><img src="https://i.imgur.com/XMRajB4.png" width="100" height="100"/></a>
+<a href="https://tmodloader.net"><img src="https://i.imgur.com/I24RTbO.png" /></a>
 ___
 **Server Owner**
 - [**Home**](Home)
