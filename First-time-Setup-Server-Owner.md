@@ -1,9 +1,15 @@
-In order to install TerrariaChatRelay, you must install TerrariaHooks. Once you have done that, enable both mods and start up a tModLoaderServer.exe instance.
+Installing TerrariaChatRelay (or TCR for short) is very simple as installing the required mods and starting up your server. 
 
 **This mod will only run from a server console. You must use tModLoaderServer.exe.**
 
+In order to install TCR, you will need to download the following.
+* TerrariaHooks.tmod
+* TerrariaChatRelay.tmod
+
 ## Mod Config
-When you initialize your server, a new configuration file will be generated in your Mod Configs folder. In here, you will find useful flags for enabling and disabling different features, as well as entire relays. Below is a sample of the default configuration.
+When you initialize your server, a new configuration file called TerrariaChatRelay.json will be generated in your Mod Configs folder. In here, you will find useful flags for enabling and disabling different features, as well as entire relays. 
+
+Below is a sample of the default configuration.
 
 ```json
 {
@@ -23,3 +29,5 @@ When you initialize your server, a new configuration file will be generated in y
   }
 }
 ```
+
+You will be required to make changes to the config in order to begin using the TerrariaChatRelay. Configure the flags appropriately, then restart your server. Your changes will take effect upon reloading then you're done!
