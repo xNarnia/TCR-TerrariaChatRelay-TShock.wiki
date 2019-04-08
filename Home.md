@@ -3,6 +3,8 @@ An easy-to-use, extensible framework for relaying chat to any endpoint
 
 **This is a server-side only mod and will only work from a server console.**
 
+[Join the Discord server for support or to see the mod in action!](https://discord.gg/nJ5vPeA)
+
 ***
 
 This wiki is designed with two goals. 
