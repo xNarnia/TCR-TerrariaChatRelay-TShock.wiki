@@ -4,8 +4,7 @@ Installing TerrariaChatRelay (or TCR for short) is very simple as installing the
 **This mod will only run from a server console. You must use tModLoaderServer.exe. This should be located in your Terraria folder.**
 
 In order to install TCR, you will need to download the following.
-* TerrariaHooks.tmod
-* TerrariaChatRelay.tmod
+* [TerrariaChatRelay Mod](https://github.com/xPanini/TCR-TerrariaChatRelay/releases)
 
 ## Mod Config
 When you initialize your server, a new configuration file called **TerrariaChatRelay.json** will be generated. In here, you will find useful flags for enabling and disabling different features, as well as entire relays. 
@@ -14,6 +13,7 @@ The TerrariaChatRelay.json file is located in your **Mod Configs folder**, usual
 
 Below is a sample of the default configuration.
 
+### TCR.json
 ```json
 {
   "ShowChatMessages": true,
@@ -30,6 +30,37 @@ Below is a sample of the default configuration.
       }
     ]
   }
+}
+```
+
+### TerrariaChatRelay-Discord.json
+```json
+{
+  "Comment": "Get a BOT_TOKEN from https://discordapp.com/developers/applications/",
+  "EnableDiscord": true,
+  "CommandPrefix": "!",
+  "FirstTimeMessageShown": false,
+  "AlwaysShowFirstTimeMessage": false,
+  "EndPoints": [
+    {
+      "BotToken": "BOT_TOKEN",
+      "Channel_IDs": [
+        0
+      ]
+    }
+  ],
+  "FormatHelp1": "You can insert any of these formatters to change how your message looks! (CASE SENSITIVE)",
+  "FormatHelp2": "%playername% = Player Name",
+  "FormatHelp3": "%worldname% = World Name",
+  "FormatHelp4": "%message% = Initial message content",
+  "FormatHelp5": "%bossname% = Name of boss being summoned (only for VanillaBossSpawned)",
+  "PlayerChatFormat": ":speech_left: **%playername%:** %message%",
+  "PlayerLoggedInFormat": ":small_blue_diamond: **%playername%** joined the server.",
+  "PlayerLoggedOutFormat": ":small_orange_diamond: **%playername%** left the server.",
+  "WorldEventFormat": "**%message%**",
+  "ServerStartingFormat": ":small_blue_diamond: **%message%**",
+  "ServerStoppingFormat": ":small_orange_diamond: **%message%**",
+  "VanillaBossSpawned": ":anger: **%bossname% has awoken!**"
 }
 ```
 
