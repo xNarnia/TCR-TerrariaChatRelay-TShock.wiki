@@ -16,7 +16,7 @@ Please visit the sections below for more information. They are divided by resour
 
 ### Server Owner Resources
 * [First-time Setup](First-Time-Setup-Server-Owner)
-* Setting up a Discord Relay
+* [Setting up a Discord Relay](Discord-Relay-Setup)
 
 ### Developer Resources
 These resources are aimed to help you design your own chat relay mod using TCR as a core framework.
