@@ -2,7 +2,7 @@
 **Server Owner**
 - [**Home**](Home)
 - [First-time Setup](First-time-Setup-Server-Owner)
-- Discord Relay
+- [Discord Relay Setup](Discord-Relay-Setup)
 ___
 **Developer**
 - [Initial Setup](Home)
