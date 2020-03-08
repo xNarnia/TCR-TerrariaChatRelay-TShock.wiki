@@ -33,3 +33,6 @@ The first step to creating a new BOT is having an account to create the BOT unde
 10. Go to the **OAuth2** page.
 <br />Set up the BOT permissions accordingly, then press the **Copy** button.
 <br /><img src="https://i.imgur.com/63qvWnk.png" width="500px" />
+11. Select the server you want the BOT in, then Continue. 
+<br />You're all done!
+<br /><img src="https://i.imgur.com/wLXGw6R.png" width="500px" />
