@@ -14,6 +14,7 @@ The TerrariaChatRelay.json file is located in your **Mod Configs folder**, usual
 Below is a sample of the default configuration.
 
 ### TCR.json
+The default configuration that has flags for all relays.
 ```json
 {
   "ShowChatMessages": true,
@@ -25,6 +26,7 @@ Below is a sample of the default configuration.
 ```
 
 ### TerrariaChatRelay-Discord.json
+The default configuration for the Discord to Terraria relay. For more information on how to get a BOT token, visit the [Discord Setup](Discord-Setup) page.
 ```json
 {
   "Comment": "Get a BOT_TOKEN from https://discordapp.com/developers/applications/",
