@@ -18,18 +18,9 @@ Below is a sample of the default configuration.
 {
   "ShowChatMessages": true,
   "ShowGameEvents": true,
-  "Discord": {
-    "Comment": "Get a BOT_TOKEN from https://discordapp.com/developers/applications/",
-    "EnableDiscord": false,
-    "EndPoints": [
-      {
-        "BotToken": "BOT_TOKEN",
-        "Channel_IDs": [
-          0
-        ]
-      }
-    ]
-  }
+  "ShowServerStartMessage": true,
+  "ShowServerStopMessage": true,
+  "CheckForLatestVersion": true
 }
 ```
 
