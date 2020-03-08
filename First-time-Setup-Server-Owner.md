@@ -7,7 +7,7 @@ In order to install TCR, you will need to download the following.
 * [TerrariaChatRelay Mod](https://github.com/xPanini/TCR-TerrariaChatRelay/releases)
 
 ## Mod Config
-When you initialize your server, a new configuration file called **TerrariaChatRelay.json** will be generated. In here, you will find useful flags for enabling and disabling different features, as well as entire relays. 
+When you initialize your server, a new folder with new configuration files called **TCR.json** and **TerrariaChatRelay-Discord.json** will be generated. In here, you will find useful flags for enabling and disabling different features, as well as entire relays. 
 
 The TerrariaChatRelay.json file is located in your **Mod Configs folder**, usually found in your Documents/My Games/Terraria/TModLoader folder.
 
