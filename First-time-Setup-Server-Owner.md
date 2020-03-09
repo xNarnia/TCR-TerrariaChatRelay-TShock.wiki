@@ -6,7 +6,7 @@ Installing TerrariaChatRelay (or TCR for short) is very simple as installing the
 
 ### tModLoader
 * Download [TerrariaChatRelay Mod](https://github.com/xPanini/TCR-TerrariaChatRelay/releases)
-* Execute the mod by double-clicking it
+* Install the mod by double-clicking it
 * Alternatively, place the mod in **../My Games/Terraria/ModLoader/Mods**
 
 ### TShock
