@@ -17,6 +17,8 @@ Here is a list of all the commands. You can use all commands up to your permissi
   * `Example: !removemanager @TargetDiscordUser`
 * **Cmd** - Run a command as if on the console
   * `Example: !cmd time noon`
+  * `Example: !cmd spawnmob slime`
+  * `Example: !cmd slap User 100`
 
 ## Manager Commands
 * **Kick** - Kicks a player form the server
